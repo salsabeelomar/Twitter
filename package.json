@@ -8,8 +8,8 @@
   },
   "scripts": {
     "test": "cross-env NODE_ENV=test jest __tests__/dbTest.js",
-    "start": "cross-env NODE_ENV=production node src/server.js",
-    "dev": "cross-env NODE_ENV=development nodemon src/server.js "
+    "start": "node init && cross-env NODE_ENV=production node src/server.js",
+    "dev": "node init && cross-env NODE_ENV=development nodemon src/server.js "
   },
   "repository": {
     "type": "git",
